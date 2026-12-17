@@ -3,10 +3,10 @@
 
 ![QR tải APK](DKTN-QR.png)
 
-**Bản thử 1.0** · Cài cập nhật trực tiếp lên bản 0.9 cùng chữ ký.
+**Bản thử 1.1** · Cài cập nhật trực tiếp lên bản 0.9 hoặc 1.0 cùng chữ ký.
 
 1. Máy bố chọn **Tôi là phụ huynh** để vào bảng điều khiển. Có thể đặt trước hạn mức và giờ ngủ.
-2. Chọn **Kết nối máy con** để hiện mã ghép có hiệu lực 5 phút.
+2. Chọn **Kết nối** để hiện mã ghép có hiệu lực 5 phút.
 3. Máy con chọn **Đây là máy của con → Quét QR của bố**. Đối chiếu mã, hoàn tất cấp quyền và gửi hạn mức từ máy bố.
 
 QR trên trang này dùng để tải ứng dụng. Giữ riêng QR ghép trong ứng dụng.
