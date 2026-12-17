@@ -1,7 +1,7 @@
 # DKTN Family · Android 8+
-[Tải APK cho máy bố và máy con](https://github.com/mrdkt1111-afk/dktn-family-source/releases/latest/download/DKTN-Family.apk)
+[Tải APK cho máy bố và máy con](https://raw.githubusercontent.com/mrdkt1111-afk/dktn-family-source/main/DKTN-Family.apk)
 
-![QR tải APK](https://github.com/mrdkt1111-afk/dktn-family-source/releases/latest/download/DKTN-QR.png)
+![QR tải APK](DKTN-QR.png)
 
 **Bản thử 1.0** · Cài cập nhật trực tiếp lên bản 0.9 cùng chữ ký.
 
